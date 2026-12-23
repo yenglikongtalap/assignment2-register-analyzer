@@ -24,11 +24,17 @@ Because the code initializes RBP with `mov rbp, rsp`, both registers should have
 
 ### Register screenshots
 ![Register assignment](docs/screenshots/register_assignment.png)
+
 ![Initial register value](docs/screenshots/register_initial.png)
+
 ![After changing AL](docs/screenshots/register_after_al.png)
+
 ![After changing AX](docs/screenshots/register_after_ax.png)
+
 ![After changing EAX](docs/screenshots/register_after_eax.png)
+
 ![Special-purpose registers](docs/screenshots/special_registers.png)
+
 
 ## C. Addressing Modes
 This section covers different ways to access data in assembly. After starting with register and immediate operands, the program works with an array called `numbers`: ```asm 
@@ -72,13 +78,21 @@ Uses fixed offsets and indexes to reach specific elements in the array.
 Each result was saved to its own variable so it could be checked during debugging. The program uses `direct_result`, `indirect_result`, `indexed_result`, `second_element`, `third_element`, and `fifth_element` to store the results.
 
 ### Addressing screenshots
+
 ![Register and immediate addressing](docs/screenshots/register_immediate_addressing.png)
+
 ![Direct addressing](docs/screenshots/direct_addressing.png)
+
 ![Register indirect addressing](docs/screenshots/indirect_addressing.png)
+
 ![Based-indexed addressing](docs/screenshots/based_indexed.png)
+
 ![Second array element](docs/screenshots/second_element.png)
+
 ![Third array element](docs/screenshots/third_element.png)
+
 ![Fifth array element](docs/screenshots/fifth_element.png)
+
 
 ## D. Processor Flags
 Processor flags summarize the outcome of arithmetic instructions. In this assignment, I focused on ZF, CF, SF, and OF. I used three arithmetic cases to see how the flags change:
@@ -95,8 +109,11 @@ Quick reference for the flags:
 Adding 127 and 1 in an 8-bit register produces `0x80`. This sets OF because the result is outside the range of an 8-bit signed integer. I checked the flags immediately after each arithmetic operation in the debugger.
 
 ### Processor flags screenshots
+
 ![Zero flag](docs/screenshots/zero_flag.png)
+
 ![Carry and sign flags](docs/screenshots/carry_sign_flags.png)
+
 ![Overflow flags](docs/screenshots/overflow_flags.png)
 
 ## E. Bitwise Operations
@@ -116,9 +133,13 @@ The operations produced these results:
 AND keeps bits that are set in both operands. OR sets a bit if at least one operand has it. XOR sets bits that are different, while NOT flips every bit. Each output was saved to its own variable and inspected in the debugger. The NOT instruction does not modify the processor flags.
 
 ### Bitwise operation screenshots
+
 ![AND operation](docs/screenshots/and_operation.png)
+
 ![OR operation](docs/screenshots/or_operation.png)
+
 ![XOR operation](docs/screenshots/xor_operation.png)
+
 ![NOT operation](docs/screenshots/not_operation.png)
 
 ## F. How to Compile and Run
